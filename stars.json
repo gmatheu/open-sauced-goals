@@ -1,15 +1,15 @@
 [
   {
     "full_name": "filamentphp/filament",
-    "stargazers_count": 32645,
-    "open_issues_count": 27,
-    "forks_count": 4266
+    "stargazers_count": 32671,
+    "open_issues_count": 16,
+    "forks_count": 4264
   },
   {
     "full_name": "getpaseo/paseo",
-    "stargazers_count": 27077,
-    "open_issues_count": 1972,
-    "forks_count": 3325
+    "stargazers_count": 27489,
+    "open_issues_count": 1978,
+    "forks_count": 3386
   },
   {
     "full_name": "rohansx/workz",
@@ -19,19 +19,19 @@
   },
   {
     "full_name": "charmbracelet/crush",
-    "stargazers_count": 29271,
-    "open_issues_count": 594,
-    "forks_count": 2425
+    "stargazers_count": 29300,
+    "open_issues_count": 600,
+    "forks_count": 2429
   },
   {
     "full_name": "opencode-ai/opencode",
-    "stargazers_count": 13954,
+    "stargazers_count": 13962,
     "open_issues_count": 157,
-    "forks_count": 2368
+    "forks_count": 2370
   },
   {
     "full_name": "turbot/tailpipe",
-    "stargazers_count": 590,
+    "stargazers_count": 589,
     "open_issues_count": 8,
     "forks_count": 17
   },
@@ -43,27 +43,27 @@
   },
   {
     "full_name": "PacktPublishing/LLM-Engineers-Handbook",
-    "stargazers_count": 5459,
+    "stargazers_count": 5471,
     "open_issues_count": 36,
-    "forks_count": 1350
+    "forks_count": 1352
   },
   {
     "full_name": "pgsty/pigsty",
     "stargazers_count": 5990,
-    "open_issues_count": 28,
+    "open_issues_count": 23,
     "forks_count": 405
   },
   {
     "full_name": "avante-corp/avante.nvim",
-    "stargazers_count": 18223,
-    "open_issues_count": 45,
-    "forks_count": 864
+    "stargazers_count": 18216,
+    "open_issues_count": 42,
+    "forks_count": 867
   },
   {
     "full_name": "zauberzeug/nicegui",
-    "stargazers_count": 16380,
-    "open_issues_count": 35,
-    "forks_count": 983
+    "stargazers_count": 16391,
+    "open_issues_count": 30,
+    "forks_count": 985
   },
   {
     "full_name": "bakks/butterfish",
@@ -73,9 +73,9 @@
   },
   {
     "full_name": "Shubhamsaboo/awesome-llm-apps",
-    "stargazers_count": 146847,
-    "open_issues_count": 58,
-    "forks_count": 21668
+    "stargazers_count": 147209,
+    "open_issues_count": 66,
+    "forks_count": 21741
   },
   {
     "full_name": "devforth/OnLogs",
@@ -85,45 +85,45 @@
   },
   {
     "full_name": "jackMort/ChatGPT.nvim",
-    "stargazers_count": 3987,
+    "stargazers_count": 3986,
     "open_issues_count": 111,
     "forks_count": 312
   },
   {
     "full_name": "roboflow/supervision",
-    "stargazers_count": 51794,
-    "open_issues_count": 54,
-    "forks_count": 4978
+    "stargazers_count": 51968,
+    "open_issues_count": 62,
+    "forks_count": 5032
   },
   {
     "full_name": "darrenburns/elia",
-    "stargazers_count": 2483,
+    "stargazers_count": 2482,
     "open_issues_count": 27,
     "forks_count": 156
   },
   {
     "full_name": "Genivia/ugrep",
-    "stargazers_count": 3344,
+    "stargazers_count": 3349,
     "open_issues_count": 16,
     "forks_count": 149
   },
   {
     "full_name": "rockerBOO/awesome-neovim",
-    "stargazers_count": 21638,
-    "open_issues_count": 13,
-    "forks_count": 1107
+    "stargazers_count": 21649,
+    "open_issues_count": 10,
+    "forks_count": 1110
   },
   {
     "full_name": "kardolus/chatgpt-cli",
     "stargazers_count": 970,
     "open_issues_count": 0,
-    "forks_count": 71
+    "forks_count": 72
   },
   {
     "full_name": "llmware-ai/llmware",
-    "stargazers_count": 14819,
+    "stargazers_count": 14814,
     "open_issues_count": 103,
-    "forks_count": 2921
+    "forks_count": 2919
   },
   {
     "full_name": "t1gu1/astrovim-config",
@@ -139,8 +139,8 @@
   },
   {
     "full_name": "nvim-mini/mini.nvim",
-    "stargazers_count": 9698,
-    "open_issues_count": 39,
+    "stargazers_count": 9702,
+    "open_issues_count": 40,
     "forks_count": 320
   },
   {
@@ -151,9 +151,9 @@
   },
   {
     "full_name": "tldr-pages/tldr",
-    "stargazers_count": 64362,
-    "open_issues_count": 320,
-    "forks_count": 5624
+    "stargazers_count": 64387,
+    "open_issues_count": 313,
+    "forks_count": 5636
   },
   {
     "full_name": "kellya/rofi-sound",
@@ -169,13 +169,13 @@
   },
   {
     "full_name": "dvmarinoff/Auuki",
-    "stargazers_count": 933,
-    "open_issues_count": 53,
-    "forks_count": 178
+    "stargazers_count": 935,
+    "open_issues_count": 55,
+    "forks_count": 179
   },
   {
     "full_name": "leo-arch/clifm",
-    "stargazers_count": 1741,
+    "stargazers_count": 1743,
     "open_issues_count": 25,
     "forks_count": 56
   }
